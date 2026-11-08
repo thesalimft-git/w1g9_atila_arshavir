@@ -77,12 +77,46 @@ body {
 
 
 
-.pb-6 {
-  padding-bottom: 6px;
+.py-10 {
+  padding-bottom: 10px;
+  padding-top: 10px;
+}
+
+.py-20 {
+  padding-bottom: 20px;
+  padding-top: 20px;
 }
 
 
-.px-6 {
-  padding-left: 6px;
-  padding-right: 6px;
+.px-30 {
+  padding-left: 30px;
+  padding-right: 30px;
+}
+
+.fs-2 {
+  font-size: 1.6rem;
+}
+
+
+.mx-auto {
+  margin: auto;
+}
+
+
+.rounded-pill {
+  border-radius: 100px;
+}
+
+.px-20 {
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.px-15 {
+  padding-left: 15px;
+  padding-right: 15px;
+}
+.py-10 {
+  padding-top: 10px;
+  padding-bottom: 10px;
 }

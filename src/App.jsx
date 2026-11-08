@@ -1,4 +1,5 @@
 import './App.css'
+import 'bootstrap-icons/font/bootstrap-icons.min.css'
 import MobileMenu from './partials/MobileMenu'
 import Navbar from './partials/Navbar'
 
