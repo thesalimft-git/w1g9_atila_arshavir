@@ -1,0 +1,6 @@
+:root {
+  --primary: blue;
+  --primary-hover: rgb(6, 6, 225);
+  --primary-front: white;
+  --secondary: rgb(235, 234, 234);
+}

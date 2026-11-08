@@ -1,0 +1,88 @@
+@font-face {
+  font-family: 'vazir';
+  src: url(/fonts/vazir.woff);
+}
+
+body {
+  font-family: 'vazir';
+}
+
+.d-flex {
+  display: flex;
+}
+
+.flex-row {
+  flex-direction: row;
+}
+
+.justify-content-center {
+  justify-content: center;
+}
+
+.justify-content-between {
+  justify-content: space-between;
+}
+
+.align-items-center {
+  align-items: center;
+}
+
+.gap-5 {
+  gap: 5px;
+}
+
+.navbar-item {
+  text-decoration: none;
+  color: var(--primary-front);
+  padding: 15px 10px;
+  display: flex;
+  align-items: center;
+}
+
+.navbar-item:hover {
+  background-color: var(--primary-hover);
+}
+
+.bg-primary {
+  background-color: var(--primary);
+}
+
+body {
+  margin: 0px;
+}
+
+
+
+.fixed {
+  position: fixed;
+}
+
+.bottom-0 {
+  bottom: 0;
+}
+
+.w-100 {
+  width: 100%;
+}
+
+.bg-secondary {
+  background-color: var(--secondary);
+}
+
+
+.border-primary {
+  border: 2px solid var(--secondary);
+}
+
+
+
+
+.pb-6 {
+  padding-bottom: 6px;
+}
+
+
+.px-6 {
+  padding-left: 6px;
+  padding-right: 6px;
+}
