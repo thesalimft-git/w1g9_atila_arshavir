@@ -17,3 +17,26 @@ If you are developing a production application, we recommend using TypeScript wi
 
 
 
+css + html
+
+html => content, text, image, audio
+css  => style, color, font, layout
+
+react => modular, component, ...
+
+2 => navigation
+url, path, route
+
+
+react router dom
+
+
+
+src/pages/HomePage.jsx
+path, route ==> app.js homepage.jsx
+
+
+/login   => LoginPage
+/post
+/buy
+/basket
