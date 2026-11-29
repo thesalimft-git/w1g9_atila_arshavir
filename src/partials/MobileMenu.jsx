@@ -1,4 +1,5 @@
 import { menuItems } from "@/services/menu_items";
+import { Link } from "react-router-dom";
 
 export default function MobileMenu() {
   return (
@@ -7,9 +8,9 @@ export default function MobileMenu() {
         <div className="d-flex flex-row justify-content-between border-primary bg-secondary rounded-pill px-15 py-10">
           {menuItems.map((item) => (
             <div key={item.path}>
-              <a href={item.path}>
+              <Link to={item.path}>
                 <i className={`bi fs-2 bi-${item.icon}`}></i>
-              </a>
+              </Link>
             </div>
           ))}
         </div>
